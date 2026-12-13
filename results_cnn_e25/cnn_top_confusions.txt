@@ -1,0 +1,5 @@
+Early blight -> Late blight: 13
+Early blight -> Septoria leaf spot: 12
+Target Spot -> Late blight: 6
+Spider mites Two-spotted spider mite -> Late blight: 6
+Tomato Yellow Leaf Curl Virus -> Late blight: 5

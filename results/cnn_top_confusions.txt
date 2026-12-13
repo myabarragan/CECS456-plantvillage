@@ -1,0 +1,5 @@
+Bacterial spot -> Tomato Yellow Leaf Curl Virus: 28
+Target Spot -> Spider mites Two-spotted spider mite: 19
+Spider mites Two-spotted spider mite -> Tomato Yellow Leaf Curl Virus: 14
+healthy -> Spider mites Two-spotted spider mite: 12
+Early blight -> Septoria leaf spot: 12

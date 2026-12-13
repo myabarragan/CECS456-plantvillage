@@ -1,0 +1,5 @@
+Late blight -> Early blight: 9
+Target Spot -> Early blight: 3
+Spider mites Two-spotted spider mite -> Target Spot: 2
+Leaf Mold -> Spider mites Two-spotted spider mite: 2
+Late blight -> Leaf Mold: 2

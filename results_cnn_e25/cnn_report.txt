@@ -1,0 +1,16 @@
+                                      precision    recall  f1-score   support
+
+                      Bacterial spot      0.997     0.969     0.983       319
+                        Early blight      0.954     0.833     0.890       150
+                         Late blight      0.870     0.986     0.925       286
+                           Leaf Mold      0.938     0.958     0.948       142
+                  Septoria leaf spot      0.929     0.989     0.958       265
+Spider mites Two-spotted spider mite      0.988     0.948     0.967       251
+                         Target Spot      0.975     0.914     0.943       210
+       Tomato Yellow Leaf Curl Virus      0.996     0.990     0.993       803
+                 Tomato mosaic virus      1.000     0.964     0.981        55
+                             healthy      1.000     1.000     1.000       238
+
+                            accuracy                          0.967      2719
+                           macro avg      0.965     0.955     0.959      2719
+                        weighted avg      0.969     0.967     0.967      2719

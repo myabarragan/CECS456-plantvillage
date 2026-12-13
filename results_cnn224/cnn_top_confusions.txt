@@ -1,0 +1,5 @@
+Late blight -> Early blight: 10
+Target Spot -> Spider mites Two-spotted spider mite: 9
+Bacterial spot -> Early blight: 6
+Tomato Yellow Leaf Curl Virus -> Spider mites Two-spotted spider mite: 5
+Tomato Yellow Leaf Curl Virus -> Bacterial spot: 4
